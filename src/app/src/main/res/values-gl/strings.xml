@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">SintroReminder</string>
+    <string name="switch_toolbar">Modo cor</string>
+    <string name="logo">Logo da aplicación</string>
+
+    <!-- Textos pantalla de inicio -->
+    <string name="pregunta_inicial">Quen vai usar a aplicación?</string>
+    <string name="btn_paciente">Paciente</string>
+    <string name="btn_familiar">Familiar</string>
+
+
+    <!-- Textos pantalla código familiar -->
+    <string name="codigo_usuario">Introduce o código do usuario</string>
+    <string name="btn_aceptar">Aceptar</string>
+
+
+    <!-- Textos pantalla telefono -->
+    <string name="telefono_usuario">Introduce o teu número de teléfono</string>
+    <string name="telefono_familiar">Introduce o número de teléfono do paciente</string>
+
+
+    <!-- Textos pantalla calendario -->
+    <string-array name="dias_semana">
+        <item name="lunes">L</item>
+        <item name="martes">M</item>
+        <item name="miercoles">M</item>
+        <item name="jueves">X</item>
+        <item name="viernes">V</item>
+        <item name="sabado">S</item>
+        <item name="domingo">D</item>
+    </string-array>
+    <string name="tratamiento">Tratamento: </string>
+    <string name="proximo_control">Seguinte control: </string>
+
+
+    <!-- Textos pantalla medicación -->
+    <string-array name="nombreMeses">
+        <item>XAN</item>
+        <item>FEB</item>
+        <item>MAR</item>
+        <item>ABR</item>
+        <item>MAI</item>
+        <item>XUN</item>
+        <item>XUL</item>
+        <item>AGO</item>
+        <item>SET</item>
+        <item>OUT</item>
+        <item>NOV</item>
+        <item>DEC</item>
+    </string-array>
+    <string name="noTomar">NON TOMAR</string>
+    <string name="control">CONTROL</string>
+    <string name="seleccionar_dosis">Selecciona a dose</string>
+
+
+    <!-- Textos pantalla ajustes -->
+    <string name="idioma">Idioma</string>
+    <string-array name="lista_desplegable_idioma">
+        <item>Galego</item>
+        <item>Español</item>
+        <item>English</item>
+    </string-array>
+    <string name="alarma">Alarma</string>
+    <string name="sonidoAlarma">Selecciona un son</string>
+    <string name="vibración">Vibrar</string>
+    <string name="codigo_familiar">Código familiar</string>
+    <string name="btn_alarma">Engadir alarma</string>
+
+
+    <!-- Textos pantalla alarmas -->
+    <string name="descripcion_alarma">Nome da alarma</string>
+
+
+    <!-- Textos actividad alarma -->
+    <string name="dosis_alarma">Dose a tomar</string>
+    <string name="btn_toma">¡TOMADA!</string>
+    <string name="recordatorio_control">Recordatorio control:</string>
+
+
+    <!-- Textos pantalla estadísticas -->
+    <string name="diasTomados">Días tomados</string>
+    <string name="totalDiasTratamiento">Total días tratamento:</string>
+    <string name="totalDiasTomados">Total días tomados:</string>
+    <string name="totalDiasOlvidos">Total días esquecidos:</string>
+    <string name="mediaINR">Media INR:</string>
+    <string name="noDatos">Non hai datos a mostrar</string>
+
+
+    <!-- Textos barra navegación inferior -->
+    <string name="FragCalendario">Calendario</string>
+    <string name="FragMedicacion">Medicación</string>
+    <string name="FragAjustes">Axustes</string>
+    <string name="FragAlarmas">Alarmas</string>
+    <string name="FragEstadisticas">Estatísticas</string>
+
+
+    <!-- Textos alert dialog -->
+    <string name="btnAceptar">Aceptar</string>
+    <string name="btnCancelar">Cancelar</string>
+
+
+    <!-- Textos notificaciones -->
+    <string name="notificaionPaciente">Recordatorio: mañá é o día do control ás"</string>
+    <string name="notificacionNoTomado">O usuario NON tomou a medicación</string>
+    <string name="notificacionTomado">O usuario tomou o Sintrom</string>
+</resources>

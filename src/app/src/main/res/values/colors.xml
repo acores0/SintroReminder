@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF0B73BE</color>
+    <color name="secondary">#FFBDE0FA</color>
+    <color name="background">#FFE1F0FD</color>
+    <color name="tomado">#FFFAF6BD</color>
+    <color name="no_tomado">#FFFABDC1</color>
+    <color name="gris">#FFCCCCCC</color>
+    <color name="gris_oscuro">#FF7E7E7E</color>
+    <color name="background_red">#FF7777</color>
+    <color name="red">#B10000</color>
+    <color name="green">#006406</color>
+    <color name="black">#FF0B2946</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SintroReminder" parent="Theme.MaterialComponents.DayNight.NoActionBar" >
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorAccent">@color/primary</item>
+    </style>
+
+    <!-- Estilo DatePicker -->
+    <style name="CustomDatePicker" parent="@android:style/Widget.Material.DatePicker">
+        <item name="android:headerBackground">@color/secondary</item>
+        <item name="android:datePickerMode">calendar</item>
+    </style>
+
+    <!-- Estilo DatePickerDialog -->
+    <style name="CustomDatePickerDialog" parent="ThemeOverlay.MaterialComponents.MaterialCalendar">
+        <item name="android:datePickerStyle">@style/CustomDatePicker</item>
+        <!--<item name="android:windowBackground">#FFFFFF</item> Fondo del diálogo -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/black</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorAccent">@color/primary</item>
+    </style>
+
+
+    <!-- Estilo checkbox -->
+    <style name="CustomCheckbox" parent="Theme.AppCompat.Light">
+        <!-- Color checked -->
+        <item name="colorAccent">@color/primary</item>
+    </style>
+
+
+    <!-- Estilos chips no seleccionados -->
+    <style name="CustomChip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/chip_background_color</item>
+        <item name="android:textColor">@color/chip_text_color</item>
+        <item name="android:fontFamily">@font/rokkitt_bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="chipMinHeight">40dp</item>
+    </style>
+
+</resources>

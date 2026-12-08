@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:paddingHorizontal="30dp"
+    android:paddingTop="50dp"
+    android:paddingBottom="80dp"
+    tools:context=".AlarmaActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:fontFamily="@font/rokkitt_medium"
+        android:gravity="center_horizontal"
+        android:text="@string/dosis_alarma"
+        android:textColor="@color/black"
+        android:textSize="55sp" />
+
+    <!-- Iconos dosis -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/imagenDosis_0"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/dosis_alarma"
+            android:src="@drawable/dosis_4"
+            android:visibility="gone"
+            app:tint="@color/primary"
+            tools:ignore="NestedWeights" />
+
+        <View
+            android:id="@+id/separador_1"
+            android:layout_width="10dp"
+            android:layout_height="0dp" />
+
+        <ImageView
+            android:id="@+id/imagenDosis_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/dosis_alarma"
+            android:src="@drawable/dosis_4"
+            android:visibility="gone"
+            app:tint="@color/primary" />
+
+        <View
+            android:id="@+id/separador_2"
+            android:layout_width="10dp"
+            android:layout_height="0dp" />
+
+        <ImageView
+            android:id="@+id/imagenDosis_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/dosis_alarma"
+            android:src="@drawable/dosis_4"
+            android:visibility="gone"
+            app:tint="@color/primary" />
+
+    </LinearLayout>
+
+
+
+    <TextView
+        android:id="@+id/mensaje"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fontFamily="@font/rokkitt_bold"
+        android:text="@string/noTomar"
+        android:textColor="@color/black"
+        android:textSize="60sp"
+        android:visibility="gone"
+        android:layout_weight="1"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/recordatorio_control"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/rokkitt_bold"
+        android:textColor="@color/black"
+        android:textSize="30sp"
+        android:visibility="gone"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btn_tomada"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="@font/rokkitt_medium"
+        android:gravity="center_horizontal"
+        android:padding="10dp"
+        android:text="@string/btn_toma"
+        android:textSize="40sp" />
+
+</LinearLayout>

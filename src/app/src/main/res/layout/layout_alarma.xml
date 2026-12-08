@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:id="@+id/item_alarma"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20dp"
+    app:cardBackgroundColor="@color/background"
+    app:cardCornerRadius="15dp"
+    app:contentPaddingLeft="10dp"
+    app:contentPaddingRight="10dp"
+    app:contentPaddingTop="10dp"
+    app:contentPaddingBottom="10dp"
+    android:elevation="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:animateLayoutChanges="true"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/hora_alarma"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rokkitt_medium"
+                android:text="@string/horaAlarma"
+                android:textSize="50sp"
+                android:textColor="@color/gris_oscuro"/>
+
+            <Switch
+                android:id="@+id/switch_alarma"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="end"
+                android:layout_weight="1"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/sonido_alarma"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:gravity="start"
+            android:layout_marginVertical="5dp"
+            android:drawablePadding="10dp"
+            android:fontFamily="@font/rokkitt_medium"
+            android:textColor="@android:color/black"
+            app:drawableLeftCompat="@drawable/ic_bell" />
+
+
+        <CheckBox
+            android:id="@+id/vibrar_alarma"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vibración"
+            android:textSize="20sp"
+            android:fontFamily="@font/rokkitt_medium"
+            android:checked="true"
+            android:layout_gravity="end"
+            android:drawablePadding="10dp"/>
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/descripcion_alarma"
+            android:inputType="text"
+            android:fontFamily="@font/rokkitt_medium"
+            android:textSize="20sp"
+            android:layout_marginBottom="10dp"
+            android:id="@+id/descripcion_alarma"/>
+
+
+        <ImageButton
+            android:id="@+id/borrar_alarma"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:contentDescription="Guardar"
+            android:scaleType="center"
+            android:src="@drawable/ic_trash"
+            android:textSize="20sp"
+            android:background="@android:color/transparent"
+            app:tint="@color/primary"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/medicacionFragment"
+        android:icon="@drawable/ic_pill"
+        android:title="@string/FragMedicacion"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/calendarioFragment"
+        android:icon="@drawable/ic_calendar_month"
+        android:title="@string/FragCalendario"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/alarmasFragment"
+        android:icon="@drawable/ic_alarm"
+        android:title="@string/FragAlarmas"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/estadisticasFragment"
+        android:icon="@drawable/ic_line_chart"
+        android:title="@string/FragEstadisticas"
+        app:showAsAction="ifRoom" />
+
+
+    <item
+        android:id="@+id/ajustesFragment"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/FragAjustes"
+        app:showAsAction="ifRoom" />
+</menu>

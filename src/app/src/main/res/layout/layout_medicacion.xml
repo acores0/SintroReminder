@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="5dp"
+    android:background="@color/background"
+    android:layout_marginBottom="5dp"
+    android:id="@+id/layout_medicacion">
+
+    <LinearLayout
+        android:id="@+id/contenedor_fecha"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/numero_dia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="01"
+            android:textSize="50sp"
+            android:fontFamily="@font/rokkitt_bold"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/nombre_mes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ENE"
+            android:textSize="25sp"
+            android:fontFamily="@font/rokkitt_medium"
+            android:textColor="@color/black" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/contenedor_dosis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/texto_medicacion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/noTomar"
+            android:textSize="50sp"
+            android:fontFamily="@font/rokkitt_bold"
+            android:textColor="@color/black"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/icono_dosis_1"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:contentDescription="TODO"
+            app:tint="@color/primary"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/icono_dosis_2"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:contentDescription="TODO"
+            app:tint="@color/primary"
+            android:visibility="gone"
+            android:layout_marginHorizontal="15dp" />
+
+        <ImageView
+            android:id="@+id/icono_dosis_3"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:contentDescription="TODO"
+            app:tint="@color/primary"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</LinearLayout>

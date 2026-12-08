@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/background"
+    android:padding="20dp">
+    
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:contentDescription="@string/logo"
+        android:src="@drawable/ic_logo"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:fontFamily="@font/rokkitt_medium"
+        android:textSize="30sp"
+        android:textColor="@color/black"
+        android:text="@string/codigo_usuario"/>
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:hint="_________"
+        android:inputType="text"
+        android:letterSpacing="1.5"
+        android:maxLength="9"
+        android:layout_marginVertical="20dp"
+        android:background="@android:color/transparent"
+        android:fontFamily="@font/rokkitt_medium"
+        android:textSize="18sp"
+        android:id="@+id/input_codigo"/>
+
+    <Button
+        android:id="@+id/btn_aceptar"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/btn_rounded"
+        android:textColor="@color/white"
+        android:text="@string/btn_aceptar"
+        android:fontFamily="@font/rokkitt_medium"
+        android:textSize="20sp"
+        android:gravity="center"/>
+
+</LinearLayout>
