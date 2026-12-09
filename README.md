@@ -1,5 +1,5 @@
 # SintroReminder
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![API](https://img.shields.io/badge/API-REST-6C757D?style=for-the-badge&logo=fastapi&logoColor=white)
 
 
 Aplicación móvil para el seguimiento y recordatorio de la toma del Sintrom.
@@ -11,9 +11,6 @@ Aplicación móvil para el seguimiento y recordatorio de la toma del Sintrom.
 - [Tecnologías utilizadas](#tecnologías-utilizadas)
 - [Capturas de pantalla](#capturas-de-pantalla)
 - [Instalación y ejecución](#instalación-y-ejecución)
-  - [Requisitos de software](#requisitos-de-software)
-  - [Configuración del servidor](#configuración-del-servidor)
-  - [Instalación de la aplicación](#instalación-de-la-aplicación)
 - [Autoría](#autoría)
 
 
@@ -69,6 +66,11 @@ La interpretación de los resultados médicos y cualquier decisión relacionada 
 | Kotlin | Lenguaje principal de desarrollo |
 | Android | Plataforma de ejecución |
 | Android Studio | Entorno de desarrollo |
+| PHP | Desarrollo de la lógica del servidor y gestión de las peticiones. |
+| API REST | Comunicación e intercambio de información entre la aplicación móvil y el servidor. |
+| MySQL | Sistema gestor de bases de datos para almacenar y consultar la información. |
+| JSON | Formato de intercambio de datos entre la aplicación y la API. |
+| XML | Definición de interfaces y recursos de diseño de Android, si se utiliza el sistema tradicional de vistas. |
 
 
 ## Capturas de pantalla
@@ -140,11 +142,13 @@ Interfaz que muestra la dosis a tomar.
 
 ## Instalación y ejecución
 
-### Requisitos de software
-- Entorno de desarrollo Android Studio.
-- Servidor web Apache para alojar la API.
-- PHP 7.2 o superior.
-- MySQL como sistema gestor de bases de datos.
+- Entorno de desarrollo Android Studio para el desarrollo de la aplicación móvil.
+- Dominio para acceder a los servicios de la aplicación.
+- Servidor web Apache para alojar y ejecutar la API.
+- PHP 7.2 o superior para desarrollar la lógica del servidor y gestionar las peticiones de la API.
+- Servidor de base de datos para almacenar y gestionar la información.
+- MySQL como sistema gestor de bases de datos (SGBD).
+
 
 ### Configuración del servidor
 - Instalar y configurar un servidor web utilizando Apache.
@@ -152,11 +156,12 @@ Interfaz que muestra la dosis a tomar.
 - Copiar los archivos PHP de la API en el directorio correspondiente al dominio configurado en el servidor web.
 - Crear la base de datos e importar su estructura mediante el archivo .sql que contiene el modelo de datos de la aplicación.
 
+
 ### Instalación de la aplicación
 - **Clonación del repositorio:** clonar el repositorio que contiene el código fuente de la aplicación en una carpeta.
 - **Abrir el proyecto en Android Studio:** acceder a la opción File > Open del menú de Android Studio y seleccionar la carpeta del proyecto clonado.
 - **Configuración de las dependencias:** comprobar que todas las dependencias están correctamente declaradas en el archivo build.gradle del módulo app y sincronizar el proyecto.
-- **Configuración de la API:** editar el archivo ConexionBD.php de la API para establecer la URL del servidor donde está alojada la base de datos, así como las credenciales de acceso correspondientes.
+- **Configuración de la base de datos:** editar el archivo ConexionBD.php de la API para establecer la URL del servidor donde está alojada la base de datos, así como las credenciales de acceso correspondientes y editar el archivo Retrofit.kt de la aplicación móvil ubicado en la carpeta baseDatos para establecer la URL del servidor de base de datos.
 - **Ejecución de la aplicación:** conectar un dispositivo Android o iniciar un emulador desde Android Studio. A continuación, pulsar el botón Run para compilar e instalar la aplicación.
 
 

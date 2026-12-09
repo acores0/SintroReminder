@@ -20,8 +20,7 @@ import retrofit2.http.POST
 import retrofit2.http.Query
 
 object Retrofit {
-    //private const val BASE_URL = "http://arancha.rial.com.es/"
-    private const val BASE_URL = "http://10.0.2.2/sintroreminder/"
+    private const val BASE_URL = "url_servidor"
 
     private val builder: Retrofit.Builder = Retrofit.Builder()
         .baseUrl(BASE_URL)

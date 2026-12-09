@@ -33,7 +33,7 @@
         android:layout_marginVertical="20dp"
         android:background="@android:color/transparent"
         android:fontFamily="@font/rokkitt_medium"
-        android:textSize="18sp"
+        android:textSize="20sp"
         android:id="@+id/input_codigo"/>
 
     <Button

@@ -114,18 +114,27 @@ class AlarmasFragment : Fragment() {
      */
     @RequiresApi(Build.VERSION_CODES.N)
     private fun calcularHoraAlarma(hora: String = "00:00:00"): String {
+        var existeAlarma = true
         val fechaHora = FechaHora()
         fechaHora.establecerHoraString(hora)
 
-        val alarmas = model.listaAlarmas.value ?: return fechaHora.obtenerHoraMySQL()
+        while(existeAlarma){
+            if (model.listaAlarmas.value!!.size > 0){
+                model.listaAlarmas.value?.forEach {
+                    if (it.hora == fechaHora.obtenerHoraMySQL()){
+                        existeAlarma = false
+                    }
+                }
 
-        // Si hay alarma, sumar un minuto y llamar a la función de nuevo
-        if (alarmas.any { it.hora == fechaHora.obtenerHoraMySQL() }) {
-            fechaHora.sumarMinutos(1)
-            return calcularHoraAlarma(fechaHora.obtenerHoraMySQL())
+                if (!existeAlarma){
+                    fechaHora.sumarMinutos(1)
+                }
+
+            } else {
+                existeAlarma = false
+            }
         }
 
-        // Si no hay alarma, devolver la hora actual
         return fechaHora.obtenerHoraMySQL()
     }
 }
